@@ -1,7 +1,7 @@
 // Offline-Speicher (Service Worker) der App „IGT: Lernstoff“.
 // Wird von werkzeuge\baue-inhalte.ps1 erzeugt. NICHT von Hand ändern.
 // Beim ersten Öffnen speichert das Handy alle Dateien. Danach geht die App auch ohne Internet.
-const VERSION = "lernstoff-ef9f548946";
+const VERSION = "lernstoff-860fce7508";
 const DATEIEN = [
   "./",
   "app.js",
@@ -151,6 +151,7 @@ const DATEIEN = [
   "inhalte/ait/jg1/16-montage-heizungstechnik/selbstcheck.html",
   "inhalte/ait/jg1/17-stahlrohr-gewinde-flansche/arbeitsblatt.html",
   "inhalte/ait/jg1/17-stahlrohr-gewinde-flansche/bilder/fehler_aufgabe.png",
+  "inhalte/ait/jg1/17-stahlrohr-gewinde-flansche/bilder/flachdicht_info_aufgabe.png",
   "inhalte/ait/jg1/17-stahlrohr-gewinde-flansche/bilder/foto_a_flansch_aufgabe.png",
   "inhalte/ait/jg1/17-stahlrohr-gewinde-flansche/bilder/foto_a_nippel_aufgabe.png",
   "inhalte/ait/jg1/17-stahlrohr-gewinde-flansche/bilder/foto_a_pressfitting_aufgabe.png",
@@ -158,6 +159,7 @@ const DATEIEN = [
   "inhalte/ait/jg1/17-stahlrohr-gewinde-flansche/bilder/foto_a_verschraubung_aufgabe.png",
   "inhalte/ait/jg1/17-stahlrohr-gewinde-flansche/bilder/foto_auslauf_aufgabe.png",
   "inhalte/ait/jg1/17-stahlrohr-gewinde-flansche/bilder/foto_dichtfaden_aufgabe.png",
+  "inhalte/ait/jg1/17-stahlrohr-gewinde-flansche/bilder/foto_flachdichtung_aufgabe.png",
   "inhalte/ait/jg1/17-stahlrohr-gewinde-flansche/bilder/foto_flansch_aufgabe.png",
   "inhalte/ait/jg1/17-stahlrohr-gewinde-flansche/bilder/foto_flansch_schnitt_aufgabe.png",
   "inhalte/ait/jg1/17-stahlrohr-gewinde-flansche/bilder/foto_hanf_aufgabe.png",
