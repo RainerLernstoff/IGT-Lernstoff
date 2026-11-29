@@ -166,6 +166,15 @@ const INHALTE = {
                 { name: "Arbeitsblatt", info: "Infokästen und Aufgaben zum Ausfüllen", datei: "inhalte/ait/jg1/17-stahlrohr-gewinde-flansche/arbeitsblatt.html" },
                 { name: "✓ Selbstcheck", info: "8 Fragen, ca. 5 Minuten", datei: "inhalte/ait/jg1/17-stahlrohr-gewinde-flansche/selbstcheck.html#17" }
               ]
+            },
+            {
+              id: "18-stromkreis",
+              name: "18 Stromkreis",
+              info: "Arbeitsblatt, Selbstcheck",
+              teile: [
+                { name: "Arbeitsblatt", info: "Infokästen und Aufgaben zum Ausfüllen", datei: "inhalte/ait/jg1/18-stromkreis/arbeitsblatt.html" },
+                { name: "✓ Selbstcheck", info: "8 Fragen, ca. 5 Minuten", datei: "inhalte/ait/jg1/18-stromkreis/selbstcheck.html#18" }
+              ]
             }
           ]
         },

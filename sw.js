@@ -1,7 +1,7 @@
 // Offline-Speicher (Service Worker) der App „IGT: Lernstoff“.
 // Wird von werkzeuge\baue-inhalte.ps1 erzeugt. NICHT von Hand ändern.
 // Beim ersten Öffnen speichert das Handy alle Dateien. Danach geht die App auch ohne Internet.
-const VERSION = "lernstoff-7a983270a2";
+const VERSION = "lernstoff-4db3cfb1ad";
 const DATEIEN = [
   "./",
   "app.js",
@@ -167,6 +167,18 @@ const DATEIEN = [
   "inhalte/ait/jg1/17-stahlrohr-gewinde-flansche/bilder/foto_verschraubung_schnitt_aufgabe.png",
   "inhalte/ait/jg1/17-stahlrohr-gewinde-flansche/bilder/gewinde_info_aufgabe.png",
   "inhalte/ait/jg1/17-stahlrohr-gewinde-flansche/selbstcheck.html",
+  "inhalte/ait/jg1/18-stromkreis/arbeitsblatt.html",
+  "inhalte/ait/jg1/18-stromkreis/bilder/boiler_skizze_aufgabe.png",
+  "inhalte/ait/jg1/18-stromkreis/bilder/dreiecke_info_aufgabe.png",
+  "inhalte/ait/jg1/18-stromkreis/bilder/foto_hauswasserwerk_aufgabe.png",
+  "inhalte/ait/jg1/18-stromkreis/bilder/foto_typenschild_boiler_aufgabe.png",
+  "inhalte/ait/jg1/18-stromkreis/bilder/kessel_aufgabe.png",
+  "inhalte/ait/jg1/18-stromkreis/bilder/schaltzeichen_buchst_aufgabe.png",
+  "inhalte/ait/jg1/18-stromkreis/bilder/schaltzeichen_info_aufgabe.png",
+  "inhalte/ait/jg1/18-stromkreis/bilder/typenschild_hww_aufgabe.png",
+  "inhalte/ait/jg1/18-stromkreis/bilder/zaehler_info_aufgabe.png",
+  "inhalte/ait/jg1/18-stromkreis/bilder/zaehler_zwei_aufgabe.png",
+  "inhalte/ait/jg1/18-stromkreis/selbstcheck.html",
   "inhalte/ait/jg3/waermepumpe/bilder/cop_vorlauf_aufgabe.png",
   "inhalte/ait/jg3/waermepumpe/bilder/energiefluss_aufgabe.png",
   "inhalte/ait/jg3/waermepumpe/bilder/kaeltekreislauf_aufgabe.png",
