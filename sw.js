@@ -1,7 +1,7 @@
 // Offline-Speicher (Service Worker) der App „IGT: Lernstoff“.
 // Wird von werkzeuge\baue-inhalte.ps1 erzeugt. NICHT von Hand ändern.
 // Beim ersten Öffnen speichert das Handy alle Dateien. Danach geht die App auch ohne Internet.
-const VERSION = "lernstoff-739c8df7de";
+const VERSION = "lernstoff-e6fafc1ac2";
 const DATEIEN = [
   "./",
   "app.js",
@@ -35,6 +35,7 @@ const DATEIEN = [
   "inhalte/ait/jg1/03-rohrdurchmesser/bilder/schlitz_aufgabe.png",
   "inhalte/ait/jg1/03-rohrdurchmesser/selbstcheck.html",
   "inhalte/ait/jg1/04-rohrwerkstoffe/arbeitsblatt.html",
+  "inhalte/ait/jg1/04-rohrwerkstoffe/bilder/haus_e_aufgabe.png",
   "inhalte/ait/jg1/04-rohrwerkstoffe/bilder/misch_regel_aufgabe.png",
   "inhalte/ait/jg1/04-rohrwerkstoffe/selbstcheck.html",
   "inhalte/ait/jg1/05-meterriss-gefaelle/arbeitsblatt.html",
@@ -181,6 +182,10 @@ const DATEIEN = [
   "inhalte/ait/jg1/18-stromkreis/bilder/zaehler_info_aufgabe.png",
   "inhalte/ait/jg1/18-stromkreis/bilder/zaehler_zwei_aufgabe.png",
   "inhalte/ait/jg1/18-stromkreis/selbstcheck.html",
+  "inhalte/ait/jg1/19-wasser-eigenschaften/arbeitsblatt.html",
+  "inhalte/ait/jg1/19-wasser-eigenschaften/bilder/aggregat_info_aufgabe.png",
+  "inhalte/ait/jg1/19-wasser-eigenschaften/bilder/frost_info_aufgabe.png",
+  "inhalte/ait/jg1/19-wasser-eigenschaften/selbstcheck.html",
   "inhalte/ait/jg3/waermepumpe/bilder/cop_vorlauf_aufgabe.png",
   "inhalte/ait/jg3/waermepumpe/bilder/energiefluss_aufgabe.png",
   "inhalte/ait/jg3/waermepumpe/bilder/kaeltekreislauf_aufgabe.png",

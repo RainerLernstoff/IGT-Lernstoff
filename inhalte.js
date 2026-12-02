@@ -175,6 +175,15 @@ const INHALTE = {
                 { name: "Arbeitsblatt", info: "Infokästen und Aufgaben zum Ausfüllen", datei: "inhalte/ait/jg1/18-stromkreis/arbeitsblatt.html" },
                 { name: "✓ Selbstcheck", info: "8 Fragen, ca. 5 Minuten", datei: "inhalte/ait/jg1/18-stromkreis/selbstcheck.html#18" }
               ]
+            },
+            {
+              id: "19-wasser-eigenschaften",
+              name: "19 Wasser Eigenschaften",
+              info: "Arbeitsblatt, Selbstcheck",
+              teile: [
+                { name: "Arbeitsblatt", info: "Infokästen und Aufgaben zum Ausfüllen", datei: "inhalte/ait/jg1/19-wasser-eigenschaften/arbeitsblatt.html" },
+                { name: "✓ Selbstcheck", info: "8 Fragen, ca. 5 Minuten", datei: "inhalte/ait/jg1/19-wasser-eigenschaften/selbstcheck.html#19" }
+              ]
             }
           ]
         },
