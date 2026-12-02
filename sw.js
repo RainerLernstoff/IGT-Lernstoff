@@ -1,7 +1,7 @@
 // Offline-Speicher (Service Worker) der App „IGT: Lernstoff“.
 // Wird von werkzeuge\baue-inhalte.ps1 erzeugt. NICHT von Hand ändern.
 // Beim ersten Öffnen speichert das Handy alle Dateien. Danach geht die App auch ohne Internet.
-const VERSION = "lernstoff-e6fafc1ac2";
+const VERSION = "lernstoff-5232461e77";
 const DATEIEN = [
   "./",
   "app.js",
@@ -186,6 +186,13 @@ const DATEIEN = [
   "inhalte/ait/jg1/19-wasser-eigenschaften/bilder/aggregat_info_aufgabe.png",
   "inhalte/ait/jg1/19-wasser-eigenschaften/bilder/frost_info_aufgabe.png",
   "inhalte/ait/jg1/19-wasser-eigenschaften/selbstcheck.html",
+  "inhalte/ait/jg1/20-brandschutz/arbeitsblatt.html",
+  "inhalte/ait/jg1/20-brandschutz/bilder/fehler_aufgabe.png",
+  "inhalte/ait/jg1/20-brandschutz/bilder/haus_info_aufgabe.png",
+  "inhalte/ait/jg1/20-brandschutz/bilder/klappe_info_aufgabe.png",
+  "inhalte/ait/jg1/20-brandschutz/bilder/manschette_info_aufgabe.png",
+  "inhalte/ait/jg1/20-brandschutz/bilder/mineral_info_aufgabe.png",
+  "inhalte/ait/jg1/20-brandschutz/selbstcheck.html",
   "inhalte/ait/jg3/waermepumpe/bilder/cop_vorlauf_aufgabe.png",
   "inhalte/ait/jg3/waermepumpe/bilder/energiefluss_aufgabe.png",
   "inhalte/ait/jg3/waermepumpe/bilder/kaeltekreislauf_aufgabe.png",

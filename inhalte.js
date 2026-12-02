@@ -184,6 +184,15 @@ const INHALTE = {
                 { name: "Arbeitsblatt", info: "Infokästen und Aufgaben zum Ausfüllen", datei: "inhalte/ait/jg1/19-wasser-eigenschaften/arbeitsblatt.html" },
                 { name: "✓ Selbstcheck", info: "8 Fragen, ca. 5 Minuten", datei: "inhalte/ait/jg1/19-wasser-eigenschaften/selbstcheck.html#19" }
               ]
+            },
+            {
+              id: "20-brandschutz",
+              name: "20 Brandschutz",
+              info: "Lernstoffblatt, Selbstcheck",
+              teile: [
+                { name: "Lernstoffblatt", info: "Infokästen und Aufgaben zum Ausfüllen", datei: "inhalte/ait/jg1/20-brandschutz/arbeitsblatt.html" },
+                { name: "✓ Selbstcheck", info: "8 Fragen, ca. 5 Minuten", datei: "inhalte/ait/jg1/20-brandschutz/selbstcheck.html#20" }
+              ]
             }
           ]
         },
