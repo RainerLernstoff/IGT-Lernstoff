@@ -202,6 +202,15 @@ const INHALTE = {
                 { name: "Lernstoffblatt", info: "Infokästen und Aufgaben zum Ausfüllen", datei: "inhalte/ait/jg1/21-arbeitssicherheit/arbeitsblatt.html" },
                 { name: "✓ Selbstcheck", info: "8 Fragen, ca. 5 Minuten", datei: "inhalte/ait/jg1/21-arbeitssicherheit/selbstcheck.html#21" }
               ]
+            },
+            {
+              id: "22-rohrbefestigung",
+              name: "22 Rohrbefestigung",
+              info: "Lernstoffblatt, Selbstcheck",
+              teile: [
+                { name: "Lernstoffblatt", info: "Infokästen und Aufgaben zum Ausfüllen", datei: "inhalte/ait/jg1/22-rohrbefestigung/arbeitsblatt.html" },
+                { name: "✓ Selbstcheck", info: "8 Fragen, ca. 5 Minuten", datei: "inhalte/ait/jg1/22-rohrbefestigung/selbstcheck.html#22" }
+              ]
             }
           ]
         },
