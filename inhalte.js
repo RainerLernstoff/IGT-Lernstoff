@@ -193,6 +193,15 @@ const INHALTE = {
                 { name: "Lernstoffblatt", info: "Infokästen und Aufgaben zum Ausfüllen", datei: "inhalte/ait/jg1/20-brandschutz/arbeitsblatt.html" },
                 { name: "✓ Selbstcheck", info: "8 Fragen, ca. 5 Minuten", datei: "inhalte/ait/jg1/20-brandschutz/selbstcheck.html#20" }
               ]
+            },
+            {
+              id: "21-arbeitssicherheit",
+              name: "21 Arbeitssicherheit",
+              info: "Lernstoffblatt, Selbstcheck",
+              teile: [
+                { name: "Lernstoffblatt", info: "Infokästen und Aufgaben zum Ausfüllen", datei: "inhalte/ait/jg1/21-arbeitssicherheit/arbeitsblatt.html" },
+                { name: "✓ Selbstcheck", info: "8 Fragen, ca. 5 Minuten", datei: "inhalte/ait/jg1/21-arbeitssicherheit/selbstcheck.html#21" }
+              ]
             }
           ]
         },
