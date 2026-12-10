@@ -15,7 +15,7 @@
   var zurueck = document.getElementById("zurueck");
 
   // Farbstreifen links am Knopf: der Reihe nach die Leitungs-Kennfarben
-  // (KW grün, WW orange, Z violett, VL rot, RL blau, G gelb, SW braun, AL olivgrün)
+  // (KW grün, WW orange, Z violett, VL rot, RL blau, G gelb, ABL braun, AL olivgrün)
   var KENNFARBEN = ["#2e9b4f", "#e07a1f", "#7b4bb0", "#c8322b", "#2f6fc0", "#e8c21a", "#8a5a2b", "#6b7a2a"];
 
   // Einen großen Knopf bauen (eigentlich ein Link, darum <a>)

@@ -17,18 +17,19 @@
 
   // Eingaben vergleichbar machen: Groß/klein egal, Leerzeichen egal, "3,0" = "3", "-" = "–"
   // Zahl mit Einheit: "1,50 m" = "1,5 m". Steht die Einheit schon im Blatt, reicht auch nur die Zahl ("1200" = "1200 mm").
-  var EINHEIT = /^(\d+(?:,\d+)?)(km|m|dm|cm|mm)?$/;
+  // Vorzeichen (seit 10.12.2026): "-35 cm" = "−35 cm" (Rechen-Minus U+2212), "+20" = "+20 cm"
+  var EINHEIT = /^([+–]?)(\d+(?:,\d+)?)(km|m|dm|cm|mm)?$/;
   function gleich(eingabe, richtig) {
     function sauber(t) {
-      t = String(t).trim().toLowerCase().replace(/\s+/g, "").replace(/[-‐‑–—]/g, "–").replace(/\./g, "");
+      t = String(t).trim().toLowerCase().replace(/\s+/g, "").replace(/[-‐‑–—−]/g, "–").replace(/\./g, "");
       var m = t.match(EINHEIT);
-      if (m) t = String(parseFloat(m[1].replace(",", "."))) + (m[2] || "");
+      if (m) t = m[1] + String(parseFloat(m[2].replace(",", "."))) + (m[3] || "");
       return t;
     }
     var e = sauber(eingabe), r = sauber(richtig);
     if (e === "") return false;
     if (e === r) return true;
-    var re = r.match(/^(\d+(?:\.\d+)?)(km|m|dm|cm|mm)$/);
+    var re = r.match(/^([+–]?\d+(?:\.\d+)?)(km|m|dm|cm|mm)$/);
     return !!re && e === re[1];
   }
 
