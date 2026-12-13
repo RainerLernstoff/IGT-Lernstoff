@@ -132,6 +132,15 @@ const INHALTE = {
               ]
             },
             {
+              id: "13-dichte-masse-gewichtskraft",
+              name: "13 Dichte, Masse, Gewichtskraft",
+              info: "Arbeitsblatt, Selbstcheck",
+              teile: [
+                { name: "Arbeitsblatt", info: "Infokästen und Aufgaben zum Ausfüllen", datei: "inhalte/ait/jg1/13-dichte-masse-gewichtskraft/arbeitsblatt.html" },
+                { name: "✓ Selbstcheck", info: "8 Fragen, ca. 5 Minuten", datei: "inhalte/ait/jg1/13-dichte-masse-gewichtskraft/selbstcheck.html#13" }
+              ]
+            },
+            {
               id: "14-kupferlegierungen-armaturen",
               name: "14 Kupferlegierungen, Armaturen",
               info: "Arbeitsblatt, Selbstcheck",
